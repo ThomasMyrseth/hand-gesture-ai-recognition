@@ -86,4 +86,7 @@ def proccesCamera():
 
     # closing all windows from cameraFeed
     cv2.destroyAllWindows()
+
+
+    
 proccesCamera()

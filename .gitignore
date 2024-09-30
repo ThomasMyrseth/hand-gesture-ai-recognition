@@ -7,7 +7,5 @@ datasets/
 #ignore the myEnv
 myenv/
 
-runs/
-
 yolo8n.pt
 yolo8s.pt
